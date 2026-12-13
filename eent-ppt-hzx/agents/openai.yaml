@@ -1,0 +1,4 @@
+interface:
+  display_name: "EENT-PPT-hzx"
+  short_description: "内置五官科医院红色模板，支持四套图文预览与可编辑科研汇报制作"
+  default_prompt: "请用 $eent-ppt-hzx 根据我的材料制作学术汇报，先给逐页大纲和四套带图预览，A 使用内置 EENT 医院红模板，等我选定后制作可编辑 PPTX。"
